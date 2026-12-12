@@ -1,0 +1,2591 @@
+{
+  "metadata": {
+    "source_file": "index (50).html",
+    "application": "Nexus AI | Pro Studio (Single File React)",
+    "total_lines": 1001,
+    "theme_style": "Dark Cyberpunk / Neon Brutalist UI",
+    "notes": [
+      "CSS rules for .play-icon, .safe-zone-overlay, .watermark, .live-caption, and .playback-controls appear twice in <style> (lines 127-136 and 139-148).",
+      "Some elements use CSS variables (e.g. var(--primary)) while React inline styles often hardcode the same hex value (e.g. #00ffcc)."
+    ],
+    "total_unique_colors": 33,
+    "total_color_usages_mapped": 230,
+    "total_gradients": 6
+  },
+  "css_variables": {
+    "--bg-dark": {
+      "value": "#09090b",
+      "line": 19,
+      "role": "Main app & body dark background"
+    },
+    "--bg-panel": {
+      "value": "#121217",
+      "line": 19,
+      "role": "Panels, navbar, timeline, popup & cards background"
+    },
+    "--bg-card": {
+      "value": "#1a1a21",
+      "line": 19,
+      "role": "Inner cards, toolbars, dropdowns & track headers background"
+    },
+    "--primary": {
+      "value": "#00ffcc",
+      "line": 20,
+      "role": "Primary neon mint/cyan accent color"
+    },
+    "--secondary": {
+      "value": "#7000ff",
+      "line": 20,
+      "role": "Secondary neon purple/violet accent color"
+    },
+    "--text-main": {
+      "value": "#fff",
+      "line": 21,
+      "role": "Primary white text color"
+    },
+    "--text-dim": {
+      "value": "#a1a1aa",
+      "line": 21,
+      "role": "Secondary muted grey text & icons"
+    },
+    "--border": {
+      "value": "rgba(255,255,255,0.1)",
+      "line": 21,
+      "role": "Subtle translucent white borders"
+    }
+  },
+  "colors_by_value": {
+    "#09090b": {
+      "name": "Deep Obsidian Black (Main Dark Background)",
+      "css_variable": "--bg-dark",
+      "category": "Background",
+      "usages": [
+        {
+          "line": 19,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--bg-dark",
+          "raw_value": "#09090b",
+          "purpose": "CSS variable definition for main dark background"
+        },
+        {
+          "line": 25,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": "body",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "Page body background"
+        },
+        {
+          "line": 27,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": "::-webkit-scrollbar-track",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "Custom scrollbar track background"
+        },
+        {
+          "line": 96,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".monitor-section",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "Monitor & properties workspace background"
+        },
+        {
+          "line": 118,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".num-input",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "X/Y coordinate number input background"
+        },
+        {
+          "line": 169,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".landing-page",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "Landing page container background"
+        },
+        {
+          "line": 202,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".plan-card-mini",
+          "property": "background (gradient stop)",
+          "raw_value": "linear-gradient(135deg, #1a1a21, #09090b)",
+          "purpose": "End color of mini plan card diagonal gradient"
+        },
+        {
+          "line": 485,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Home dashboard wrapper <div>",
+          "property": "background",
+          "raw_value": "var(--bg-dark)",
+          "purpose": "Main scrollable dashboard container background"
+        },
+        {
+          "line": 978,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Add New Track footer <div>",
+          "property": "background",
+          "raw_value": "#09090b",
+          "purpose": "Bottom area holding the ADD NEW TRACK button"
+        }
+      ],
+      "total_usages": 9
+    },
+    "#121217": {
+      "name": "Dark Slate Navy (Panel Background)",
+      "css_variable": "--bg-panel",
+      "category": "Background",
+      "usages": [
+        {
+          "line": 19,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--bg-panel",
+          "raw_value": "#121217",
+          "purpose": "CSS variable definition for panel background"
+        },
+        {
+          "line": 55,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".navbar",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Top navigation bar background"
+        },
+        {
+          "line": 73,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".left-panel",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Left cloud assets & tabs sidebar background"
+        },
+        {
+          "line": 133,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Video playback control pill background"
+        },
+        {
+          "line": 145,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls (duplicate)",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Duplicate CSS rule for playback controls background"
+        },
+        {
+          "line": 151,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-section",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Bottom timeline container background"
+        },
+        {
+          "line": 174,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".hero-cta-box",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Landing page hero CTA box background"
+        },
+        {
+          "line": 178,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".price-card",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Pricing card background"
+        },
+        {
+          "line": 211,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-box",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Compact tool box background"
+        },
+        {
+          "line": 228,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".popup-box",
+          "property": "background",
+          "raw_value": "var(--bg-panel)",
+          "purpose": "Upgrade popup modal box background"
+        },
+        {
+          "line": 827,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Floating clip edit toolbar <div>",
+          "property": "background",
+          "raw_value": "#121217",
+          "purpose": "Floating bar showing Clip Selected / SPLIT / DELETE"
+        },
+        {
+          "line": 854,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler left corner spacer <div>",
+          "property": "background",
+          "raw_value": "#121217",
+          "purpose": "Empty top-left corner above track headers"
+        }
+      ],
+      "total_usages": 12
+    },
+    "#1a1a21": {
+      "name": "Charcoal Violet (Card & Input Background)",
+      "css_variable": "--bg-card",
+      "category": "Background",
+      "usages": [
+        {
+          "line": 19,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--bg-card",
+          "raw_value": "#1a1a21",
+          "purpose": "CSS variable definition for card background"
+        },
+        {
+          "line": 58,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-switcher",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "AI Auto / Advanced Pro pill container background"
+        },
+        {
+          "line": 62,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".format-select",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "Aspect ratio (9:16 / 16:9) dropdown background"
+        },
+        {
+          "line": 81,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".asset-card",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "Draggable cloud asset list item background"
+        },
+        {
+          "line": 108,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".properties-panel",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "Tool Properties inspector card background"
+        },
+        {
+          "line": 153,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-toolbar",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "Timeline top toolbar (pointer/scissors/magnet/zoom) background"
+        },
+        {
+          "line": 160,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-header",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "Sticky left track header (V1, A1) background"
+        },
+        {
+          "line": 202,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".plan-card-mini",
+          "property": "background (gradient start)",
+          "raw_value": "linear-gradient(135deg, #1a1a21, #09090b)",
+          "purpose": "Start color of mini plan card diagonal gradient"
+        },
+        {
+          "line": 243,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-card-long",
+          "property": "background",
+          "raw_value": "var(--bg-card)",
+          "purpose": "40-features grid tool card background"
+        },
+        {
+          "line": 690,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Video/Audio URL <input>",
+          "property": "background",
+          "raw_value": "#1a1a21",
+          "purpose": "URL text input background in AI Web Scraper tab"
+        },
+        {
+          "line": 701,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Start Time <input>",
+          "property": "background",
+          "raw_value": "#1a1a21",
+          "purpose": "Start Time number input background"
+        },
+        {
+          "line": 710,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "End Time <input>",
+          "property": "background",
+          "raw_value": "#1a1a21",
+          "purpose": "End Time number input background"
+        },
+        {
+          "line": 853,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler bar <div>",
+          "property": "background",
+          "raw_value": "#1a1a21",
+          "purpose": "0s, 5s, 10s... time ruler background"
+        }
+      ],
+      "total_usages": 13
+    },
+    "#1e1e26": {
+      "name": "Dark Indigo Grey (Media Thumbnail Card)",
+      "css_variable": null,
+      "category": "Background",
+      "usages": [
+        {
+          "line": 647,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "Uploaded media thumbnail card <div>",
+          "property": "background",
+          "raw_value": "#1e1e26",
+          "purpose": "Background of imported video/image grid square"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#00ffcc": {
+      "name": "Neon Mint / Cyan (Primary Accent)",
+      "css_variable": "--primary",
+      "category": "Accent / Brand",
+      "usages": [
+        {
+          "line": 20,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--primary",
+          "raw_value": "#00ffcc",
+          "purpose": "CSS variable definition for primary neon accent"
+        },
+        {
+          "line": 56,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".nav-brand",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "'NEXUS' brand text color"
+        },
+        {
+          "line": 60,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-btn.active",
+          "property": "background",
+          "raw_value": "var(--primary)",
+          "purpose": "Active mode button (AI Auto / Advanced Pro) background"
+        },
+        {
+          "line": 63,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".render-btn",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, var(--secondary), var(--primary))",
+          "purpose": "CLOUD RENDER button gradient end color"
+        },
+        {
+          "line": 77,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".tab-headers button.active",
+          "property": "color & border-bottom",
+          "raw_value": "var(--primary)",
+          "purpose": "Active sidebar tab icon color and bottom indicator line"
+        },
+        {
+          "line": 80,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".tab-title",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Cloud Library section heading color"
+        },
+        {
+          "line": 82,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".asset-card:hover",
+          "property": "border-color",
+          "raw_value": "var(--primary)",
+          "purpose": "Asset card hover highlight border"
+        },
+        {
+          "line": 86,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".upload-box:hover",
+          "property": "border-color & color",
+          "raw_value": "var(--primary)",
+          "purpose": "Upload box hover border and text color"
+        },
+        {
+          "line": 114,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".panel-header",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "'Tool Properties' heading color"
+        },
+        {
+          "line": 119,
+          "section": "CSS",
+          "ui_area": "Properties Panel & Timeline",
+          "selector_or_component": ".slider-input",
+          "property": "accent-color",
+          "raw_value": "var(--primary)",
+          "purpose": "Range slider thumb & filled track color"
+        },
+        {
+          "line": 135,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls i:hover",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Playback control icon hover color"
+        },
+        {
+          "line": 147,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls i:hover (duplicate)",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Duplicate rule for playback icon hover"
+        },
+        {
+          "line": 155,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".tools i:hover",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Timeline toolbar icon hover color"
+        },
+        {
+          "line": 172,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".hero-title span",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Highlighted word in landing hero title"
+        },
+        {
+          "line": 174,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".hero-cta-box",
+          "property": "border",
+          "raw_value": "1px dashed var(--primary)",
+          "purpose": "Hero CTA dashed border"
+        },
+        {
+          "line": 179,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".price-card:hover",
+          "property": "border-color",
+          "raw_value": "var(--primary)",
+          "purpose": "Pricing card hover border"
+        },
+        {
+          "line": 183,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".tier-price",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Pricing tier amount text color"
+        },
+        {
+          "line": 187,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".feature-list i.fa-check",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Included feature checkmark icon"
+        },
+        {
+          "line": 190,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-outline",
+          "property": "border & color",
+          "raw_value": "var(--primary)",
+          "purpose": "Outline button border and text"
+        },
+        {
+          "line": 191,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-outline:hover",
+          "property": "background",
+          "raw_value": "var(--primary)",
+          "purpose": "Outline button hover fill"
+        },
+        {
+          "line": 192,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-solid",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, var(--secondary), var(--primary))",
+          "purpose": "Solid CTA button gradient end color"
+        },
+        {
+          "line": 215,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-box:hover",
+          "property": "border-color",
+          "raw_value": "var(--primary)",
+          "purpose": "Tool box hover border"
+        },
+        {
+          "line": 216,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-icon",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Tool box icon color"
+        },
+        {
+          "line": 247,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-card-long:hover",
+          "property": "border-color",
+          "raw_value": "var(--primary)",
+          "purpose": "40-features card hover border"
+        },
+        {
+          "line": 248,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-card-long i.main-icon",
+          "property": "color",
+          "raw_value": "var(--primary)",
+          "purpose": "Main feature icon on each dashboard card"
+        },
+        {
+          "line": 253,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".badge-basic",
+          "property": "background",
+          "raw_value": "#00ffcc",
+          "purpose": "'BASIC' tier badge background on feature cards"
+        },
+        {
+          "line": 491,
+          "section": "React JS Data",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Creator Basic plan object",
+          "property": "color (borderLeft, title, UPGRADE button bg)",
+          "raw_value": "#00ffcc",
+          "purpose": "Creator Basic (₹699) plan card accent color"
+        },
+        {
+          "line": 529,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Popup feature icon wrapper <div>",
+          "property": "color (when tier !== 'pro')",
+          "raw_value": "#00ffcc",
+          "purpose": "Large modal icon color for Basic tier features"
+        },
+        {
+          "line": 535,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Popup plan name <strong>",
+          "property": "color (when tier !== 'pro')",
+          "raw_value": "#00ffcc",
+          "purpose": "Highlighted 'Creator Basic (₹699)' text in modal"
+        },
+        {
+          "line": 542,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button>",
+          "property": "background (gradient, Basic tier)",
+          "raw_value": "linear-gradient(90deg, #00ffcc, #00b4d8)",
+          "purpose": "Upgrade button gradient start for Basic tier"
+        },
+        {
+          "line": 582,
+          "section": "React JSX",
+          "ui_area": "Navbar",
+          "selector_or_component": "Focus Mode <button>",
+          "property": "border & color",
+          "raw_value": "#00ffcc",
+          "purpose": "Focus Mode / Exit Focus button border and text"
+        },
+        {
+          "line": 638,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "IMPORT <button>",
+          "property": "background",
+          "raw_value": "var(--primary)",
+          "purpose": "File import button background"
+        },
+        {
+          "line": 662,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "Media thumbnail '+' add button <div>",
+          "property": "background",
+          "raw_value": "var(--primary)",
+          "purpose": "Small plus button to add media to timeline"
+        },
+        {
+          "line": 677,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "AI Web Scraper container <div>",
+          "property": "border",
+          "raw_value": "1px dashed #00ffcc",
+          "purpose": "Dashed neon border around scraper box"
+        },
+        {
+          "line": 678,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "AI WEB SCRAPER <h4>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "AI Web Scraper header title & robot icon"
+        },
+        {
+          "line": 701,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Start Time <input>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "Start Time input value text color"
+        },
+        {
+          "line": 710,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "End Time <input>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "End Time input value text color"
+        },
+        {
+          "line": 718,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "FETCH & ADD TO TIMELINE <button>",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, #7000ff, #00ffcc)",
+          "purpose": "Fetch button gradient end color"
+        },
+        {
+          "line": 791,
+          "section": "React JSX",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".live-caption <span>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "'NEXUS' highlighted word in default preview caption"
+        },
+        {
+          "line": 801,
+          "section": "React JSX",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": "Play icon <i.fa-play>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "Center play button icon in playback bar"
+        },
+        {
+          "line": 813,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Pointer tool icon <i.fa-arrow-pointer>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "Active selection pointer tool in timeline toolbar"
+        },
+        {
+          "line": 828,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Floating toolbar status text <div>",
+          "property": "color (when selectedItemId truthy)",
+          "raw_value": "#00ffcc",
+          "purpose": "'Clip Selected (Ready to Edit)' active status text"
+        },
+        {
+          "line": 985,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "ADD NEW TRACK <button>",
+          "property": "color",
+          "raw_value": "#00ffcc",
+          "purpose": "Add New Track button text & icon color"
+        }
+      ],
+      "total_usages": 43
+    },
+    "#7000ff": {
+      "name": "Electric Neon Purple (Secondary Accent)",
+      "css_variable": "--secondary",
+      "category": "Accent / Brand",
+      "usages": [
+        {
+          "line": 20,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--secondary",
+          "raw_value": "#7000ff",
+          "purpose": "CSS variable definition for secondary accent"
+        },
+        {
+          "line": 28,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": "::-webkit-scrollbar-thumb",
+          "property": "background",
+          "raw_value": "var(--secondary)",
+          "purpose": "Custom scrollbar draggable thumb color"
+        },
+        {
+          "line": 63,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".render-btn",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, var(--secondary), var(--primary))",
+          "purpose": "CLOUD RENDER button gradient start color"
+        },
+        {
+          "line": 84,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".add-btn",
+          "property": "color",
+          "raw_value": "var(--secondary)",
+          "purpose": "Plus (+) icon on cloud library asset cards"
+        },
+        {
+          "line": 180,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".price-card.popular",
+          "property": "border",
+          "raw_value": "2px solid var(--secondary)",
+          "purpose": "Highlighted border for popular pricing tier"
+        },
+        {
+          "line": 181,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".popular-badge",
+          "property": "background",
+          "raw_value": "var(--secondary)",
+          "purpose": "Popular badge pill background"
+        },
+        {
+          "line": 192,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-solid",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, var(--secondary), var(--primary))",
+          "purpose": "Solid CTA button gradient start color"
+        },
+        {
+          "line": 254,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".badge-pro",
+          "property": "background",
+          "raw_value": "#7000ff",
+          "purpose": "'PRO' crown badge background on feature cards"
+        },
+        {
+          "line": 492,
+          "section": "React JS Data",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Nexus Pro plan object",
+          "property": "color (borderLeft, title, UPGRADE button bg)",
+          "raw_value": "#7000ff",
+          "purpose": "Nexus Pro (₹1499) plan card accent color"
+        },
+        {
+          "line": 529,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Popup feature icon wrapper <div>",
+          "property": "color (when tier === 'pro')",
+          "raw_value": "#7000ff",
+          "purpose": "Large modal icon color for Pro tier features"
+        },
+        {
+          "line": 535,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Popup plan name <strong>",
+          "property": "color (when tier === 'pro')",
+          "raw_value": "#7000ff",
+          "purpose": "Highlighted 'Nexus Pro (₹1499)' text in modal"
+        },
+        {
+          "line": 542,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button>",
+          "property": "background (gradient, Pro tier)",
+          "raw_value": "linear-gradient(90deg, #7000ff, #b5179e)",
+          "purpose": "Upgrade button gradient start for Pro tier"
+        },
+        {
+          "line": 718,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "FETCH & ADD TO TIMELINE <button>",
+          "property": "background (gradient)",
+          "raw_value": "linear-gradient(90deg, #7000ff, #00ffcc)",
+          "purpose": "Fetch button gradient start color"
+        }
+      ],
+      "total_usages": 13
+    },
+    "#fff / white": {
+      "name": "Pure White (Primary Text & Active Highlights)",
+      "css_variable": "--text-main",
+      "category": "Text & UI Highlight",
+      "usages": [
+        {
+          "line": 21,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--text-main",
+          "raw_value": "#fff",
+          "purpose": "CSS variable definition for main white text"
+        },
+        {
+          "line": 25,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": "body",
+          "property": "color",
+          "raw_value": "var(--text-main)",
+          "purpose": "Default page text color"
+        },
+        {
+          "line": 57,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".nav-brand span",
+          "property": "color",
+          "raw_value": "var(--text-main)",
+          "purpose": "'STUDIO' part of navbar logo"
+        },
+        {
+          "line": 62,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".format-select",
+          "property": "color",
+          "raw_value": "white",
+          "purpose": "Aspect ratio dropdown text color"
+        },
+        {
+          "line": 118,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".num-input",
+          "property": "color",
+          "raw_value": "white",
+          "purpose": "X/Y coordinate input text color"
+        },
+        {
+          "line": 133,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls",
+          "property": "color",
+          "raw_value": "var(--text-main)",
+          "purpose": "Playback controls icon color"
+        },
+        {
+          "line": 145,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls (duplicate)",
+          "property": "color",
+          "raw_value": "var(--text-main)",
+          "purpose": "Duplicate rule for playback controls color"
+        },
+        {
+          "line": 162,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-controls i:hover",
+          "property": "color",
+          "raw_value": "var(--text-main)",
+          "purpose": "Track eye/lock icon hover color"
+        },
+        {
+          "line": 165,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-block",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Timeline block label text color"
+        },
+        {
+          "line": 169,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".landing-page",
+          "property": "color",
+          "raw_value": "white",
+          "purpose": "Landing page default text color"
+        },
+        {
+          "line": 181,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".popular-badge",
+          "property": "color",
+          "raw_value": "white",
+          "purpose": "Popular badge text color"
+        },
+        {
+          "line": 254,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".badge-pro",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "'PRO' badge text & crown icon color"
+        },
+        {
+          "line": 504,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Nexus AI Ultimate Engine <h3>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Section heading for 40 features grid"
+        },
+        {
+          "line": 516,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Feature card title <div>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Individual tool name text"
+        },
+        {
+          "line": 532,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Modal title <h2>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Selected feature name in upgrade modal"
+        },
+        {
+          "line": 668,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "Video thumbnail play icon <i.fa-play>",
+          "property": "color",
+          "raw_value": "white",
+          "purpose": "Small play indicator on uploaded video thumbnails"
+        },
+        {
+          "line": 686,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Video/Audio URL <label>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "URL input label text"
+        },
+        {
+          "line": 690,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Video/Audio URL <input>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Typed URL text inside input"
+        },
+        {
+          "line": 834,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "SPLIT <button>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Split clip button icon & label"
+        },
+        {
+          "line": 937,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline clip item <div>",
+          "property": "color",
+          "raw_value": "#fff",
+          "purpose": "Clip filename & duration text on timeline"
+        },
+        {
+          "line": 942,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Selected timeline clip <div>",
+          "property": "border",
+          "raw_value": "2px solid #fff",
+          "purpose": "White selection outline around active clip"
+        },
+        {
+          "line": 960,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Left trim handle <div>",
+          "property": "background",
+          "raw_value": "#fff",
+          "purpose": "Left edge resize handle on selected clip"
+        },
+        {
+          "line": 963,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Right trim handle <div>",
+          "property": "background",
+          "raw_value": "#fff",
+          "purpose": "Right edge resize handle on selected clip"
+        }
+      ],
+      "total_usages": 23
+    },
+    "#000": {
+      "name": "Pure Black (High-Contrast Text & Video Canvas)",
+      "css_variable": null,
+      "category": "Text / Background",
+      "usages": [
+        {
+          "line": 60,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-btn.active",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on active neon cyan mode button"
+        },
+        {
+          "line": 63,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".render-btn",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on CLOUD RENDER gradient button"
+        },
+        {
+          "line": 123,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".preview-screen",
+          "property": "background",
+          "raw_value": "#000",
+          "purpose": "Video preview monitor canvas background"
+        },
+        {
+          "line": 191,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-outline:hover",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Hover text color on outline button"
+        },
+        {
+          "line": 192,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-solid",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Text color on solid gradient button"
+        },
+        {
+          "line": 219,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".pro-badge",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on gold pro badge"
+        },
+        {
+          "line": 251,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tier-badge",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Default black text on tier badges (BASIC)"
+        },
+        {
+          "line": 498,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Plan card UPGRADE <button>",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on plan card upgrade buttons"
+        },
+        {
+          "line": 543,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button>",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on modal upgrade button"
+        },
+        {
+          "line": 638,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "IMPORT <button>",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on neon cyan IMPORT button"
+        },
+        {
+          "line": 664,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "Media '+' icon <i.fa-plus>",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black plus icon inside neon cyan add square"
+        },
+        {
+          "line": 718,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "FETCH & ADD TO TIMELINE <button>",
+          "property": "color",
+          "raw_value": "#000",
+          "purpose": "Black text on gradient fetch button"
+        },
+        {
+          "line": 961,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Left trim handle grip bar <div>",
+          "property": "background",
+          "raw_value": "#000",
+          "purpose": "Small vertical black grip line inside left white handle"
+        },
+        {
+          "line": 964,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Right trim handle grip bar <div>",
+          "property": "background",
+          "raw_value": "#000",
+          "purpose": "Small vertical black grip line inside right white handle"
+        }
+      ],
+      "total_usages": 14
+    },
+    "#a1a1aa": {
+      "name": "Cool Zinc Grey (Secondary / Dimmed Text & Icons)",
+      "css_variable": "--text-dim",
+      "category": "Text",
+      "usages": [
+        {
+          "line": 21,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--text-dim",
+          "raw_value": "#a1a1aa",
+          "purpose": "CSS variable definition for muted grey text"
+        },
+        {
+          "line": 59,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-btn",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Inactive mode switcher button text"
+        },
+        {
+          "line": 76,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".tab-headers button",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Inactive left-panel tab icons"
+        },
+        {
+          "line": 83,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".drag-handle",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Grip icon on asset cards"
+        },
+        {
+          "line": 85,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".upload-box",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Upload box default text"
+        },
+        {
+          "line": 117,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".setting-row label",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Property slider/input labels"
+        },
+        {
+          "line": 136,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".timecode",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Monospace timecode text (00:00:15 / 00:01:00)"
+        },
+        {
+          "line": 148,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".timecode (duplicate)",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Duplicate rule for timecode text"
+        },
+        {
+          "line": 154,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".tools i",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Timeline toolbar icons (scissors, magnet)"
+        },
+        {
+          "line": 156,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".zoom-slider",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Zoom minus/plus magnifying glass icons"
+        },
+        {
+          "line": 160,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-header",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Track labels (V1, A1) and eye/lock icons"
+        },
+        {
+          "line": 173,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".hero-subtitle",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Landing page subtitle"
+        },
+        {
+          "line": 184,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".tier-price span",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Pricing '/mo' suffix"
+        },
+        {
+          "line": 186,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".feature-list li",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Pricing card feature items"
+        },
+        {
+          "line": 234,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".close-popup",
+          "property": "color",
+          "raw_value": "var(--text-dim)",
+          "purpose": "Modal close (X) icon default color"
+        },
+        {
+          "line": 490,
+          "section": "React JS Data",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Starter Plan object",
+          "property": "color (borderLeft, title, UPGRADE button bg)",
+          "raw_value": "#a1a1aa",
+          "purpose": "Starter Plan (₹0) card accent color"
+        },
+        {
+          "line": 517,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Feature card description <div>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Short description text under each of the 40 tools"
+        },
+        {
+          "line": 533,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "Modal description <p>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Upgrade prompt paragraph text"
+        },
+        {
+          "line": 681,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "AI Web Scraper info <p>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Instruction paragraph in AI Web Scraper"
+        },
+        {
+          "line": 696,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Start Time <label>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Start Time (s) label"
+        },
+        {
+          "line": 705,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "End Time <label>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "End Time (s) label"
+        },
+        {
+          "line": 758,
+          "section": "React JSX",
+          "ui_area": "Properties Panel",
+          "selector_or_component": "AI Auto Pilot lock notice <p>",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Message when properties are locked in AI mode"
+        },
+        {
+          "line": 828,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Floating toolbar status text <div>",
+          "property": "color (when no clip selected)",
+          "raw_value": "#a1a1aa",
+          "purpose": "'Tap any clip to edit' helper text"
+        },
+        {
+          "line": 857,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler tick labels (0s, 5s...)",
+          "property": "color",
+          "raw_value": "#a1a1aa",
+          "purpose": "Time markers along the timeline ruler"
+        }
+      ],
+      "total_usages": 24
+    },
+    "#71717a": {
+      "name": "Muted Slate Grey",
+      "css_variable": null,
+      "category": "Text",
+      "usages": [
+        {
+          "line": 497,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "Plan card features summary <div>",
+          "property": "color",
+          "raw_value": "#71717a",
+          "purpose": "Small feature summary text inside sliding plan cards"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#ff4444": {
+      "name": "Alert / Danger Red",
+      "css_variable": null,
+      "category": "Status / Danger / Indicator",
+      "usages": [
+        {
+          "line": 128,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".safe-zone-overlay",
+          "property": "border",
+          "raw_value": "1px dashed #ff4444",
+          "purpose": "TikTok/Reels 9:16 safe-zone dashed outline"
+        },
+        {
+          "line": 129,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".safe-zone-overlay::after",
+          "property": "color",
+          "raw_value": "#ff4444",
+          "purpose": "'TikTok/Reels Safe Zone' label below overlay"
+        },
+        {
+          "line": 140,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".safe-zone-overlay (duplicate)",
+          "property": "border",
+          "raw_value": "1px dashed #ff4444",
+          "purpose": "Duplicate rule for safe-zone border"
+        },
+        {
+          "line": 141,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".safe-zone-overlay::after (duplicate)",
+          "property": "color",
+          "raw_value": "#ff4444",
+          "purpose": "Duplicate rule for safe-zone text"
+        },
+        {
+          "line": 188,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".feature-list i.fa-xmark",
+          "property": "color",
+          "raw_value": "#ff4444",
+          "purpose": "Unavailable feature cross (X) icon"
+        },
+        {
+          "line": 235,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".close-popup:hover",
+          "property": "color",
+          "raw_value": "#ff4444",
+          "purpose": "Close modal (X) button hover highlight"
+        },
+        {
+          "line": 842,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "DELETE <button>",
+          "property": "color",
+          "raw_value": "#ff4444",
+          "purpose": "Delete clip button icon & text in floating toolbar"
+        },
+        {
+          "line": 873,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Pro Playhead vertical line <div>",
+          "property": "backgroundColor",
+          "raw_value": "#ff4444",
+          "purpose": "Red vertical playhead needle ('Laal Dandi')"
+        },
+        {
+          "line": 884,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Pro Playhead top triangle cap <div>",
+          "property": "backgroundColor",
+          "raw_value": "#ff4444",
+          "purpose": "Inverted triangle head at top of playhead"
+        }
+      ],
+      "total_usages": 9
+    },
+    "#3498db": {
+      "name": "Bright Sky Blue (Video Clip)",
+      "css_variable": null,
+      "category": "Timeline Clip",
+      "usages": [
+        {
+          "line": 312,
+          "section": "React JS Data",
+          "ui_area": "Timeline",
+          "selector_or_component": "timelineItems[0] (Main_Camera.mp4)",
+          "property": "color (applied as backgroundColor)",
+          "raw_value": "#3498db",
+          "purpose": "Default video clip block color on V1 track"
+        },
+        {
+          "line": 658,
+          "section": "React JSX",
+          "ui_area": "Left Panel -> Timeline",
+          "selector_or_component": "Imported media add-to-timeline handler",
+          "property": "color (when media.type === 'video')",
+          "raw_value": "#3498db",
+          "purpose": "Color assigned to newly added user video clips"
+        }
+      ],
+      "total_usages": 2
+    },
+    "#e74c3c": {
+      "name": "Crimson Coral Red (Audio Clip)",
+      "css_variable": null,
+      "category": "Timeline Clip",
+      "usages": [
+        {
+          "line": 313,
+          "section": "React JS Data",
+          "ui_area": "Timeline",
+          "selector_or_component": "timelineItems[1] (Aggressive_Phonk.mp3)",
+          "property": "color (applied as backgroundColor)",
+          "raw_value": "#e74c3c",
+          "purpose": "Default audio clip block color on A1 track"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#2ecc71": {
+      "name": "Emerald Green (Image Clip)",
+      "css_variable": null,
+      "category": "Timeline Clip",
+      "usages": [
+        {
+          "line": 658,
+          "section": "React JSX",
+          "ui_area": "Left Panel -> Timeline",
+          "selector_or_component": "Imported media add-to-timeline handler",
+          "property": "color (when media.type !== 'video')",
+          "raw_value": "#2ecc71",
+          "purpose": "Color assigned to newly added user image clips on V2 track"
+        }
+      ],
+      "total_usages": 1
+    },
+    "gold": {
+      "name": "Gold (Pro Badge)",
+      "css_variable": null,
+      "category": "Badge / Accent",
+      "usages": [
+        {
+          "line": 218,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".pro-badge",
+          "property": "background",
+          "raw_value": "gold",
+          "purpose": "Gold highlight badge for pro items"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#b5179e": {
+      "name": "Vivid Magenta (Pro Modal Gradient End)",
+      "css_variable": null,
+      "category": "Gradient Stop",
+      "usages": [
+        {
+          "line": 542,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button> (Pro tier)",
+          "property": "background (gradient end)",
+          "raw_value": "linear-gradient(90deg, #7000ff, #b5179e)",
+          "purpose": "Gradient end color for Pro tier upgrade CTA"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#00b4d8": {
+      "name": "Cerulean Cyan (Basic Modal Gradient End)",
+      "css_variable": null,
+      "category": "Gradient Stop",
+      "usages": [
+        {
+          "line": 542,
+          "section": "React JSX",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button> (Basic tier)",
+          "property": "background (gradient end)",
+          "raw_value": "linear-gradient(90deg, #00ffcc, #00b4d8)",
+          "purpose": "Gradient end color for Basic tier upgrade CTA"
+        }
+      ],
+      "total_usages": 1
+    },
+    "#333": {
+      "name": "Dark Grey (Hardcoded Divider & Input Border)",
+      "css_variable": null,
+      "category": "Border",
+      "usages": [
+        {
+          "line": 504,
+          "section": "React JSX",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": "40 Features section <h3>",
+          "property": "borderBottom",
+          "raw_value": "1px solid #333",
+          "purpose": "Divider line under Ultimate Engine heading"
+        },
+        {
+          "line": 690,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Video/Audio URL <input>",
+          "property": "border",
+          "raw_value": "1px solid #333",
+          "purpose": "URL input border"
+        },
+        {
+          "line": 701,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "Start Time <input>",
+          "property": "border",
+          "raw_value": "1px solid #333",
+          "purpose": "Start Time input border"
+        },
+        {
+          "line": 710,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "End Time <input>",
+          "property": "border",
+          "raw_value": "1px solid #333",
+          "purpose": "End Time input border"
+        },
+        {
+          "line": 827,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Floating clip edit toolbar <div>",
+          "property": "borderTop & borderBottom",
+          "raw_value": "1px solid #333",
+          "purpose": "Top & bottom borders of floating clip toolbar"
+        },
+        {
+          "line": 853,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler bar <div>",
+          "property": "borderBottom",
+          "raw_value": "1px solid #333",
+          "purpose": "Bottom border under time ruler"
+        },
+        {
+          "line": 854,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler left spacer <div>",
+          "property": "borderRight",
+          "raw_value": "1px solid #333",
+          "purpose": "Right border separating ruler corner from timeline"
+        },
+        {
+          "line": 978,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Add New Track footer <div>",
+          "property": "borderTop",
+          "raw_value": "1px solid #333",
+          "purpose": "Divider above ADD NEW TRACK button"
+        }
+      ],
+      "total_usages": 8
+    },
+    "#555": {
+      "name": "Medium Charcoal Grey (Ruler Tick Marks)",
+      "css_variable": null,
+      "category": "Border",
+      "usages": [
+        {
+          "line": 857,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Timeline ruler 5s tick markers",
+          "property": "borderLeft",
+          "raw_value": "1px solid #555",
+          "purpose": "Vertical tick line next to every 5s mark"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(255,255,255,0.1)": {
+      "name": "10% Translucent White (Default Borders & Faint Icons)",
+      "css_variable": "--border",
+      "category": "Border / Overlay",
+      "usages": [
+        {
+          "line": 21,
+          "section": "CSS",
+          "ui_area": "Global",
+          "selector_or_component": ":root",
+          "property": "--border",
+          "raw_value": "rgba(255,255,255,0.1)",
+          "purpose": "CSS variable definition for subtle borders"
+        },
+        {
+          "line": 55,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".navbar",
+          "property": "border-bottom",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Navbar bottom divider"
+        },
+        {
+          "line": 62,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".format-select",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Format dropdown border"
+        },
+        {
+          "line": 67,
+          "section": "CSS",
+          "ui_area": "Workspace",
+          "selector_or_component": ".workspace",
+          "property": "border-bottom",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Divider between workspace and timeline"
+        },
+        {
+          "line": 73,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".left-panel",
+          "property": "border-right",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Sidebar right divider"
+        },
+        {
+          "line": 75,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".tab-headers",
+          "property": "border-bottom",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Divider under sidebar tab icons"
+        },
+        {
+          "line": 81,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".asset-card",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Asset card outline"
+        },
+        {
+          "line": 85,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".upload-box",
+          "property": "border",
+          "raw_value": "2px dashed var(--border)",
+          "purpose": "Upload dropzone dashed border"
+        },
+        {
+          "line": 109,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".properties-panel",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Properties panel border"
+        },
+        {
+          "line": 118,
+          "section": "CSS",
+          "ui_area": "Properties Panel",
+          "selector_or_component": ".num-input",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Number input border"
+        },
+        {
+          "line": 123,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".preview-screen",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Video preview screen border"
+        },
+        {
+          "line": 127,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".play-icon",
+          "property": "color",
+          "raw_value": "rgba(255,255,255,0.1)",
+          "purpose": "Faint background video icon in empty preview"
+        },
+        {
+          "line": 133,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Playback pill border"
+        },
+        {
+          "line": 139,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".play-icon (duplicate)",
+          "property": "color",
+          "raw_value": "rgba(255,255,255,0.1)",
+          "purpose": "Duplicate rule for faint play icon"
+        },
+        {
+          "line": 145,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".playback-controls (duplicate)",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Duplicate rule for playback pill border"
+        },
+        {
+          "line": 153,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-toolbar",
+          "property": "border-bottom",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Timeline toolbar bottom divider"
+        },
+        {
+          "line": 160,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-header",
+          "property": "border-right",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Track header right divider"
+        },
+        {
+          "line": 165,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-block",
+          "property": "background",
+          "raw_value": "rgba(255,255,255,0.1)",
+          "purpose": "Default semi-transparent timeline block background"
+        },
+        {
+          "line": 178,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".price-card",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Pricing card border"
+        },
+        {
+          "line": 203,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".plan-card-mini",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Mini plan card border"
+        },
+        {
+          "line": 211,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-box",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Tool box border"
+        },
+        {
+          "line": 228,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".popup-box",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Popup modal border"
+        },
+        {
+          "line": 243,
+          "section": "CSS",
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".tool-card-long",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "40-features card border"
+        },
+        {
+          "line": 647,
+          "section": "React JSX",
+          "ui_area": "Left Panel (Media Tab)",
+          "selector_or_component": "Uploaded media thumbnail card <div>",
+          "property": "border",
+          "raw_value": "1px solid var(--border)",
+          "purpose": "Media grid square border"
+        }
+      ],
+      "total_usages": 24
+    },
+    "rgba(255,255,255,0.05)": {
+      "name": "5% Translucent White (Track Grid Lines)",
+      "css_variable": null,
+      "category": "Overlay / Grid",
+      "usages": [
+        {
+          "line": 159,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-track",
+          "property": "border-bottom",
+          "raw_value": "1px solid rgba(255,255,255,0.05)",
+          "purpose": "Subtle horizontal divider between timeline tracks"
+        },
+        {
+          "line": 164,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-body",
+          "property": "background (repeating-linear-gradient)",
+          "raw_value": "rgba(255,255,255,0.05)",
+          "purpose": "Faint vertical grid lines every 100px across timeline tracks"
+        }
+      ],
+      "total_usages": 2
+    },
+    "rgba(255,255,255,0.02)": {
+      "name": "2% Translucent White (Track Lane Tint)",
+      "css_variable": null,
+      "category": "Overlay",
+      "usages": [
+        {
+          "line": 913,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-content",
+          "property": "background",
+          "raw_value": "rgba(255,255,255,0.02)",
+          "purpose": "Very subtle lane background tint for clickable track area"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(255,255,255,0.3)": {
+      "name": "30% Translucent White (Selected Clip Glow)",
+      "css_variable": null,
+      "category": "Shadow / Glow",
+      "usages": [
+        {
+          "line": 943,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Selected timeline clip <div>",
+          "property": "boxShadow",
+          "raw_value": "0 0 10px rgba(255,255,255,0.3)",
+          "purpose": "Soft white outer glow when a clip is selected"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(255,255,255,0.5)": {
+      "name": "50% Translucent White (Watermark)",
+      "css_variable": null,
+      "category": "Text / Overlay",
+      "usages": [
+        {
+          "line": 130,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".watermark",
+          "property": "color",
+          "raw_value": "rgba(255,255,255,0.5)",
+          "purpose": "Semi-transparent 'NEXUS AI' watermark in top-left of preview"
+        },
+        {
+          "line": 142,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".watermark (duplicate)",
+          "property": "color",
+          "raw_value": "rgba(255,255,255,0.5)",
+          "purpose": "Duplicate rule for watermark color"
+        }
+      ],
+      "total_usages": 2
+    },
+    "rgba(0,0,0,0.3)": {
+      "name": "30% Translucent Black (Block Shadow)",
+      "css_variable": null,
+      "category": "Shadow",
+      "usages": [
+        {
+          "line": 165,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".timeline-block",
+          "property": "box-shadow",
+          "raw_value": "0 4px 6px rgba(0,0,0,0.3)",
+          "purpose": "Drop shadow under timeline block"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(0,0,0,0.5)": {
+      "name": "50% Translucent Black (Elevation Shadows & Badge)",
+      "css_variable": null,
+      "category": "Shadow / Overlay",
+      "usages": [
+        {
+          "line": 49,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".is-dragging",
+          "property": "box-shadow",
+          "raw_value": "0px 10px 20px rgba(0,0,0,0.5)",
+          "purpose": "Elevated shadow while dragging a clip"
+        },
+        {
+          "line": 230,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".popup-box",
+          "property": "box-shadow",
+          "raw_value": "0 10px 30px rgba(0,0,0,0.5)",
+          "purpose": "Deep modal drop shadow"
+        },
+        {
+          "line": 954,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Clip duration pill <span>",
+          "property": "background",
+          "raw_value": "rgba(0,0,0,0.5)",
+          "purpose": "Dark translucent pill behind duration (e.g. '4.0s') on clips"
+        }
+      ],
+      "total_usages": 3
+    },
+    "rgba(0,0,0,0.8)": {
+      "name": "80% Translucent Black (Modal Backdrop & Caption Shadow)",
+      "css_variable": null,
+      "category": "Overlay / Shadow",
+      "usages": [
+        {
+          "line": 131,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".live-caption",
+          "property": "text-shadow",
+          "raw_value": "0 4px 10px rgba(0,0,0,0.8)",
+          "purpose": "Strong dark shadow behind preview caption text"
+        },
+        {
+          "line": 143,
+          "section": "CSS",
+          "ui_area": "Monitor & Preview",
+          "selector_or_component": ".live-caption (duplicate)",
+          "property": "text-shadow",
+          "raw_value": "0 4px 10px rgba(0,0,0,0.8)",
+          "purpose": "Duplicate rule for caption text shadow"
+        },
+        {
+          "line": 224,
+          "section": "CSS",
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": ".popup-overlay",
+          "property": "background",
+          "raw_value": "rgba(0,0,0,0.8)",
+          "purpose": "Fullscreen dark blurred backdrop behind upgrade modal"
+        }
+      ],
+      "total_usages": 3
+    },
+    "rgba(0,255,204,0.05)": {
+      "name": "5% Translucent Neon Mint (Subtle Accent Tint)",
+      "css_variable": null,
+      "category": "Overlay / Tint",
+      "usages": [
+        {
+          "line": 86,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".upload-box:hover",
+          "property": "background",
+          "raw_value": "rgba(0,255,204,0.05)",
+          "purpose": "Faint cyan hover tint on upload box"
+        },
+        {
+          "line": 175,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".hero-cta-box:hover",
+          "property": "background",
+          "raw_value": "rgba(0,255,204,0.05)",
+          "purpose": "Faint cyan hover tint on hero CTA box"
+        },
+        {
+          "line": 677,
+          "section": "React JSX",
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "AI Web Scraper container <div>",
+          "property": "background",
+          "raw_value": "rgba(0, 255, 204, 0.05)",
+          "purpose": "Subtle neon cyan tint inside AI Web Scraper box"
+        },
+        {
+          "line": 985,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "ADD NEW TRACK <button>",
+          "property": "background",
+          "raw_value": "rgba(0, 255, 204, 0.05)",
+          "purpose": "Subtle neon cyan fill on ADD NEW TRACK button"
+        }
+      ],
+      "total_usages": 4
+    },
+    "rgba(0,255,204,0.3)": {
+      "name": "30% Translucent Neon Mint (Active Button Glow)",
+      "css_variable": null,
+      "category": "Shadow / Glow",
+      "usages": [
+        {
+          "line": 60,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-btn.active",
+          "property": "box-shadow",
+          "raw_value": "0 0 10px rgba(0,255,204,0.3)",
+          "purpose": "Neon glow around active AI Auto / Pro mode button"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(0,255,204,0.5)": {
+      "name": "50% Translucent Neon Mint (Dashed Border)",
+      "css_variable": null,
+      "category": "Border",
+      "usages": [
+        {
+          "line": 985,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "ADD NEW TRACK <button>",
+          "property": "border",
+          "raw_value": "1px dashed rgba(0, 255, 204, 0.5)",
+          "purpose": "Semi-transparent dashed neon border on ADD NEW TRACK button"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(0,255,255,0.4)": {
+      "name": "40% Translucent Cyan (Dragging Clip Glow)",
+      "css_variable": null,
+      "category": "Shadow / Glow",
+      "usages": [
+        {
+          "line": 943,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Dragging timeline clip <div>",
+          "property": "boxShadow",
+          "raw_value": "0 0 15px rgba(0,255,255,0.4)",
+          "purpose": "Cyan glow around clip while actively dragging"
+        }
+      ],
+      "total_usages": 1
+    },
+    "rgba(255,68,68,0.8)": {
+      "name": "80% Translucent Red (Playhead Glow)",
+      "css_variable": null,
+      "category": "Shadow / Glow",
+      "usages": [
+        {
+          "line": 876,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "Pro Playhead vertical line <div>",
+          "property": "boxShadow",
+          "raw_value": "0 0 12px rgba(255, 68, 68, 0.8)",
+          "purpose": "Red neon glow around timeline playhead needle"
+        }
+      ],
+      "total_usages": 1
+    },
+    "transparent": {
+      "name": "Transparent (Clear Backgrounds & Inactive Borders)",
+      "css_variable": null,
+      "category": "Utility",
+      "usages": [
+        {
+          "line": 59,
+          "section": "CSS",
+          "ui_area": "Navbar",
+          "selector_or_component": ".mode-btn",
+          "property": "background",
+          "raw_value": "transparent",
+          "purpose": "Inactive mode button background"
+        },
+        {
+          "line": 76,
+          "section": "CSS",
+          "ui_area": "Left Panel",
+          "selector_or_component": ".tab-headers button",
+          "property": "background & border-bottom",
+          "raw_value": "transparent",
+          "purpose": "Inactive sidebar tab background and bottom border"
+        },
+        {
+          "line": 164,
+          "section": "CSS",
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-body",
+          "property": "background (repeating-linear-gradient)",
+          "raw_value": "transparent",
+          "purpose": "Transparent gap between 100px timeline grid lines"
+        },
+        {
+          "line": 190,
+          "section": "CSS",
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-outline",
+          "property": "background",
+          "raw_value": "transparent",
+          "purpose": "Outline button default fill"
+        },
+        {
+          "line": 582,
+          "section": "React JSX",
+          "ui_area": "Navbar",
+          "selector_or_component": "Focus Mode <button>",
+          "property": "background",
+          "raw_value": "transparent",
+          "purpose": "Focus Mode button transparent fill"
+        },
+        {
+          "line": 834,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "SPLIT <button>",
+          "property": "background",
+          "raw_value": "transparent",
+          "purpose": "Split button transparent fill"
+        },
+        {
+          "line": 842,
+          "section": "React JSX",
+          "ui_area": "Timeline",
+          "selector_or_component": "DELETE <button>",
+          "property": "background",
+          "raw_value": "transparent",
+          "purpose": "Delete button transparent fill"
+        }
+      ],
+      "total_usages": 7
+    }
+  },
+  "gradients": [
+    {
+      "value": "linear-gradient(90deg, var(--secondary), var(--primary))",
+      "resolved_colors": [
+        "#7000ff",
+        "#00ffcc"
+      ],
+      "usages": [
+        {
+          "line": 63,
+          "ui_area": "Navbar",
+          "selector_or_component": ".render-btn",
+          "purpose": "CLOUD RENDER primary CTA button"
+        },
+        {
+          "line": 192,
+          "ui_area": "Landing Page CSS",
+          "selector_or_component": ".btn-solid",
+          "purpose": "Landing page solid CTA button"
+        }
+      ]
+    },
+    {
+      "value": "linear-gradient(90deg, #7000ff, #00ffcc)",
+      "resolved_colors": [
+        "#7000ff",
+        "#00ffcc"
+      ],
+      "usages": [
+        {
+          "line": 718,
+          "ui_area": "Left Panel (AI Web Scraper)",
+          "selector_or_component": "FETCH & ADD TO TIMELINE <button>",
+          "purpose": "Hardcoded purple-to-mint CTA button"
+        }
+      ]
+    },
+    {
+      "value": "linear-gradient(135deg, #1a1a21, #09090b)",
+      "resolved_colors": [
+        "#1a1a21",
+        "#09090b"
+      ],
+      "usages": [
+        {
+          "line": 202,
+          "ui_area": "Dashboard (Home)",
+          "selector_or_component": ".plan-card-mini",
+          "purpose": "Subtle dark diagonal card surface for sliding plan banners"
+        }
+      ]
+    },
+    {
+      "value": "linear-gradient(90deg, #7000ff, #b5179e)",
+      "resolved_colors": [
+        "#7000ff",
+        "#b5179e"
+      ],
+      "usages": [
+        {
+          "line": 542,
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button> (Pro tier)",
+          "purpose": "Purple-to-magenta button for Nexus Pro upgrade"
+        }
+      ]
+    },
+    {
+      "value": "linear-gradient(90deg, #00ffcc, #00b4d8)",
+      "resolved_colors": [
+        "#00ffcc",
+        "#00b4d8"
+      ],
+      "usages": [
+        {
+          "line": 542,
+          "ui_area": "Premium Popup Modal",
+          "selector_or_component": "UPGRADE NOW <button> (Basic tier)",
+          "purpose": "Mint-to-cerulean button for Creator Basic upgrade"
+        }
+      ]
+    },
+    {
+      "value": "repeating-linear-gradient(90deg, transparent, transparent 99px, rgba(255,255,255,0.05) 100px)",
+      "resolved_colors": [
+        "transparent",
+        "rgba(255,255,255,0.05)"
+      ],
+      "usages": [
+        {
+          "line": 164,
+          "ui_area": "Timeline",
+          "selector_or_component": ".track-body",
+          "purpose": "100px vertical grid pattern on timeline tracks"
+        }
+      ]
+    }
+  ],
+  "ui_sections_color_summary": {
+    "Global / Scrollbar": [
+      "#09090b",
+      "#7000ff",
+      "#fff"
+    ],
+    "Navbar": [
+      "#121217",
+      "#1a1a21",
+      "#00ffcc",
+      "#7000ff",
+      "#fff / white",
+      "#000",
+      "#a1a1aa",
+      "rgba(255,255,255,0.1)",
+      "rgba(0,255,204,0.3)",
+      "transparent"
+    ],
+    "Left Panel (Assets, Media, AI Scraper)": [
+      "#121217",
+      "#1a1a21",
+      "#1e1e26",
+      "#00ffcc",
+      "#7000ff",
+      "#fff / white",
+      "#000",
+      "#a1a1aa",
+      "#333",
+      "rgba(255,255,255,0.1)",
+      "rgba(0,255,204,0.05)",
+      "transparent"
+    ],
+    "Monitor & Properties Panel": [
+      "#09090b",
+      "#121217",
+      "#1a1a21",
+      "#000",
+      "#00ffcc",
+      "#ff4444",
+      "#fff / white",
+      "#a1a1aa",
+      "rgba(255,255,255,0.1)",
+      "rgba(255,255,255,0.5)",
+      "rgba(0,0,0,0.8)"
+    ],
+    "Timeline (Toolbar, Ruler, Playhead, Clips, Add Track)": [
+      "#09090b",
+      "#121217",
+      "#1a1a21",
+      "#00ffcc",
+      "#ff4444",
+      "#3498db",
+      "#e74c3c",
+      "#2ecc71",
+      "#fff",
+      "#000",
+      "#a1a1aa",
+      "#333",
+      "#555",
+      "rgba(255,255,255,0.1)",
+      "rgba(255,255,255,0.05)",
+      "rgba(255,255,255,0.02)",
+      "rgba(255,255,255,0.3)",
+      "rgba(0,0,0,0.3)",
+      "rgba(0,0,0,0.5)",
+      "rgba(0,255,204,0.05)",
+      "rgba(0,255,204,0.5)",
+      "rgba(0,255,255,0.4)",
+      "rgba(255,68,68,0.8)",
+      "transparent"
+    ],
+    "Dashboard (Home - Plans & 40 Features)": [
+      "#09090b",
+      "#121217",
+      "#1a1a21",
+      "#00ffcc",
+      "#7000ff",
+      "gold",
+      "#fff",
+      "#000",
+      "#a1a1aa",
+      "#71717a",
+      "#333",
+      "rgba(255,255,255,0.1)"
+    ],
+    "Premium Popup Modal": [
+      "#121217",
+      "#00ffcc",
+      "#7000ff",
+      "#b5179e",
+      "#00b4d8",
+      "#ff4444",
+      "#fff",
+      "#000",
+      "#a1a1aa",
+      "rgba(255,255,255,0.1)",
+      "rgba(0,0,0,0.5)",
+      "rgba(0,0,0,0.8)"
+    ]
+  }
+}
